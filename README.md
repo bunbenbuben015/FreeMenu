@@ -1,4 +1,5 @@
 # How to run FreeMenu in emulator
+# 1. Download ISO from files menu
 # 1. Download program to burn ISO
 ## Windows
 - download **Rufus** on https://rufus.ie/
